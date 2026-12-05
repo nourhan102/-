@@ -17,7 +17,8 @@ pharm_12:"صيدليات هيلث .",
 pharm_13:"صيدليات التحيوى .",
 pharm_14:"صيدليات سوسن الحديثة .",
 pharm_15:"صيدليات النجاح النايب .",
-pharm_16:"صيدليات هابى كير ."
+pharm_16:"صيدليات هابى كير .",
+pharm_17:"صيدلية وديع .",
 
 });
 
@@ -41,6 +42,7 @@ pharm_12:"Health Pharmacies.",
 pharm_13:"El-Tahawy Pharmacies.",
 pharm_14:"Sausan El-Hadeetha Pharmacies.",
 pharm_15:"Al-Nagah El-Nayeb Pharmacies.",
-pharm_16:"Happy Care Pharmacies."
+pharm_16:"Happy Care Pharmacies.",
+pharm_17:"Wadie Pharmacy.",
 
 });
