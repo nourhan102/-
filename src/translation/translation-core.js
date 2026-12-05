@@ -16,4 +16,11 @@ function applyLanguage(lang) {
   document.body.classList.toggle("en", lang === "en");
 
   localStorage.setItem("lang", lang);
+
+
+
 }
+
+  if (el.tagName === "TITLE") document.title = value;
+else el.innerText = value;
+

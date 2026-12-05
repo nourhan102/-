@@ -844,3 +844,45 @@ tr:nth-child(even) {
 
 
 
+
+
+
+/* =====================================================================
+   English mode + cards: height follows the text   (added at end of file)
+   ===================================================================== */
+
+/* 1) card-5 / card-6: in English the height follows the text.
+      overflow must stay hidden because of the green ::before hover bar. */
+body.en .card-5,
+body.en .card-6 {
+  height: auto;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* 2) president card (.card): height follows the text in Arabic AND English.
+      min-height keeps the original size when the text is short. */
+.card {
+  position: relative;
+  height: auto;
+  min-height: 28.125rem;
+}
+
+.card__content {
+  height: auto;
+  min-height: 55%;
+}
+
+.card__background {
+  position: absolute;   /* so the image doesn't add its own height to the card */
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+}
+
+
+
+.clients-slider {
+  direction: rtl;
+}
