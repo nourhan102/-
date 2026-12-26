@@ -14,7 +14,9 @@ hosp_9:"مستشفى سعاد كفافي .",
 hosp_10:"مستشفى الجابرى .",
 hosp_11:"مستشفى الجلال التخصيصى .",
 hosp_12:"مستشفى العاصمة التخصيصى .",
-hosp_13:"مستشفى رسالة ."
+hosp_13:"مستشفى رسالة ." ,  
+hosp_14:"مستشفى الكوكب الطبى ." ,
+hosp_15:"مستشفى سيدى صالح الجعفرى ."
 
 });
 
@@ -35,6 +37,8 @@ hosp_9:"Souad Kafafi Hospital.",
 hosp_10:"Al-Gabry Hospital.",
 hosp_11:"Al-Galal Specialized Hospital.",
 hosp_12:"Al-Assema Specialized Hospital.",
-hosp_13:"Resala Hospital."
+hosp_13:"Resala Hospital.",
+hosp_14:"Al-Kawkab Medical Hospital.",
+hosp_15:"Sidi Saleh Al-Jaafari Hospital."
 
 });
